@@ -1,0 +1,23 @@
+﻿
+@{
+    ViewData["Title"] = "Excluir";
+}
+
+<h1>Excluir</h1>
+
+<div class="text-center">
+
+    <form method="post" asp-action="Cadastrar">
+        <input type="number" name="id" />
+        <label>Modelo: </label>
+        <input type="text" name="Modelo" />
+        <label>Ano: </label>
+        <input type="number" name="Ano" />
+        <label>Preço:</label>
+        <input type="text" name="Preco" />
+        <label>Marca:</label>
+        <input type="text" name="Marca" />
+        <button action="submit">Enviar</button>
+    </form>
+</div>
+<p>@ViewData["Message"]</p>
